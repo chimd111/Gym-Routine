@@ -18,17 +18,6 @@ A sleek, single-page gym routine tracker with a dark, neon-accented design. Each
 2. Click any day card to expand it and see that day's exercises.
 3. Click an exercise to open a YouTube tutorial search in a new tab.
 
-## Deploy to Vercel
-
-1. Push this project, including `vercel.json`, to GitHub.
-2. In Vercel, choose **Add New > Project** and import `chimd111/Gym-Routine`.
-3. Use the **Other** framework preset and keep the root directory at the repository root. The included configuration skips the build step and serves the project directly. No dependencies or environment variables are required.
-4. Click **Deploy** and open the deployment URL. The root URL (`/`) serves `index.html`; the stylesheet and JavaScript keep their existing paths.
-
-Once connected, pushes to the configured production branch trigger production deployments, and pull requests receive preview deployments.
-
-Vercel settings: [Build configuration](https://vercel.com/docs/builds/configure-a-build).
-
 ## File Details
 
 - **`index.html`** — the main (and only) page, containing the hero section and all five day cards
