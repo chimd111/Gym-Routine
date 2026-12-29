@@ -14,18 +14,16 @@ A sleek, single-page gym routine tracker with a dark, neon-accented design. Each
 
 ### How to Use
 
-1. Open `routine.html` in your browser.
+1. Open `index.html` in your browser.
 2. Click any day card to expand it and see that day's exercises.
 3. Click an exercise to open a YouTube tutorial search in a new tab.
-
-## File Details
 
 ## Deploy to Vercel
 
 1. Push this project, including `vercel.json`, to GitHub.
 2. In Vercel, choose **Add New > Project** and import `chimd111/Gym-Routine`.
 3. Use the **Other** framework preset and keep the root directory at the repository root. The included configuration skips the build step and serves the project directly. No dependencies or environment variables are required.
-4. Click **Deploy** and open the deployment URL. The root URL (`/`) serves `routine.html`; the stylesheet and JavaScript keep their existing paths.
+4. Click **Deploy** and open the deployment URL. The root URL (`/`) serves `index.html`; the stylesheet and JavaScript keep their existing paths.
 
 Once connected, pushes to the configured production branch trigger production deployments, and pull requests receive preview deployments.
 
@@ -33,7 +31,7 @@ Vercel settings: [Build configuration](https://vercel.com/docs/builds/configure-
 
 ## File Details
 
-- **`routine.html`** — the main (and only) page, containing the hero section and all five day cards
+- **`index.html`** — the main (and only) page, containing the hero section and all five day cards
 - **`styles.css`** — all styling, including the dark theme, glass-effect cards, fade-in animations, and exercise list styling
 - **`script.js`** — handles the expand/collapse behavior for day cards and the scroll-triggered fade-in animation
 
@@ -57,4 +55,4 @@ Vercel settings: [Build configuration](https://vercel.com/docs/builds/configure-
 
 ## License
 
-This project is open-source and available under the [MIT License](LICENSE).
+No license file is currently included in this repository.
